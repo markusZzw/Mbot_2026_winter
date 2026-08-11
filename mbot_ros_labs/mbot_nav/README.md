@@ -44,6 +44,12 @@ Controllers subscribes to `/waypoints`, publishes `/cmd_vel`.
 
 Click the preview above to watch the mBot navigate with the A* planner.
 
+### Planned path
+
+The planned path and robot trajectory visualized on the occupancy grid in RViz:
+
+![Planned path in RViz](images/planned_path.png)
+
 ### Test planners offline
 
 Visualize planned path on a saved map without moving the robot.

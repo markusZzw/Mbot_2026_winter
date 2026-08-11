@@ -2,6 +2,12 @@
 - Hardware: Pico 2040 + Pi5
 - Software: Ubuntu 24 + ROS2 Jazzy + Microros
 
+## Control Performance
+
+PID with feedforward velocity tracking. The commanded linear and angular velocities are compared with the measured odometry response:
+
+![PID and feedforward velocity response](images/pid_feedforward_response.png)
+
 ## How to use
 ```bash
 # clone the repository

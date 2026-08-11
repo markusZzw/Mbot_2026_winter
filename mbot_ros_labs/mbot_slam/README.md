@@ -2,6 +2,12 @@
 
 This package contains three nodes: **mapping** (odometry-based), **localization** (particle filter on a given map), and **SLAM** (simultaneous mapping + localization). Shared algorithms live in `include/common/` and `src/common/`.
 
+## Results
+
+The generated occupancy grid map and estimated robot trajectory visualized in RViz:
+
+![mBot SLAM mapping result](images/slam_mapping_result.png)
+
 ## Odometry-based Mapping
 
 Odometry-based occupancy grid mapping. Subscribes to `/scan` and odometry tf, publishes `/map`.
