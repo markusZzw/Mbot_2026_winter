@@ -38,6 +38,12 @@ Controllers subscribes to `/waypoints`, publishes `/cmd_vel`.
     ```
 ## Navigation
 
+### A* navigation demo
+
+[![Watch the mBot A* navigation demo](https://drive.google.com/thumbnail?id=1O_u92Rh_v-vyDdPSwfUTYqtp3NsyzTwL&sz=w1000)](https://drive.google.com/file/d/1O_u92Rh_v-vyDdPSwfUTYqtp3NsyzTwL/view?usp=drive_link)
+
+Click the preview above to watch the mBot navigate with the A* planner.
+
 ### Test planners offline
 
 Visualize planned path on a saved map without moving the robot.
